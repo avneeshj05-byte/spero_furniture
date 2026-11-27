@@ -1,0 +1,7 @@
+# WordPress & OS Artifacts
+.DS_Store
+Thumbs.db
+*.zip
+*.log
+.vscode/
+.idea/
