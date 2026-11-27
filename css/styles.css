@@ -218,9 +218,3 @@ body.fade-out {
     height: calc(var(--nav-height) + 80px);
   }
 }
-
-/* WordPress Customizer & Custom Logo Support */
-.custom-logo-link { display: inline-block; line-height: 0; }
-.custom-logo { max-height: 44px; width: auto; object-fit: contain; }
-.nav-toggle { display: none; }
-
