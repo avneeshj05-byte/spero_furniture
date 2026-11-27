@@ -1,0 +1,181 @@
+/* css/contact.css */
+.contact-main {
+  padding: 4rem 2rem 8rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: flex-start;
+}
+
+.contact-info h1 {
+  font-size: clamp(3rem, 5vw, 4.5rem);
+  line-height: 1.1;
+  margin-bottom: 2rem;
+}
+
+.contact-info .subtitle {
+  font-family: var(--font-sans);
+  font-size: 1.15rem;
+  color: var(--color-text-muted);
+  max-width: 400px;
+  margin-bottom: 3rem;
+}
+
+.contact-form-wrapper {
+  background-color: var(--color-surface);
+  padding: 4rem;
+  border-radius: 4px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.input-group {
+  position: relative;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 1rem 0;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--color-border);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  color: var(--color-text);
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.input-group textarea {
+  resize: vertical;
+}
+
+.input-group label {
+  position: absolute;
+  top: 1rem;
+  left: 0;
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  pointer-events: none;
+  transition: 0.3s ease all;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  border-bottom-color: var(--color-text);
+}
+
+.input-group input:focus ~ label,
+.input-group input:not(:placeholder-shown) ~ label,
+.input-group textarea:focus ~ label,
+.input-group textarea:not(:placeholder-shown) ~ label {
+  top: -10px;
+  font-size: 0.75rem;
+  color: var(--color-text);
+}
+
+.submit-btn {
+  background-color: var(--color-text);
+  color: #fff;
+  border: none;
+  padding: 1.25rem 2rem;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: var(--color-accent);
+}
+
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+  .contact-form-wrapper {
+    padding: 2rem;
+  }
+}
+
+/* ─────────────────────────────────────────────
+   Connect With Us — Social Buttons
+───────────────────────────────────────────── */
+
+.connect-section {
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.connect-label {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  color: var(--color-text-muted);
+  margin-bottom: 1.25rem;
+}
+
+/* Button row */
+.connect-btns {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* Individual button */
+.connect-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.75rem 1.25rem;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--color-text);
+  text-decoration: none;
+  transition: background-color 0.22s ease,
+              border-color 0.22s ease,
+              color 0.22s ease;
+  white-space: nowrap;
+}
+
+.connect-btn:hover {
+  background-color: var(--color-text);
+  border-color: var(--color-text);
+  color: var(--color-bg);
+}
+
+.connect-btn svg {
+  flex-shrink: 0;
+}
+
+/* Mobile: stack buttons */
+@media (max-width: 600px) {
+  .connect-btns {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .connect-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
