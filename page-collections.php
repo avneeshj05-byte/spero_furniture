@@ -24,7 +24,7 @@
 
       <a href="<?php echo home_url('/collection-detail/?collection=reminiscence'); ?>" class="collection-card fade-up" style="transition-delay: 0.2s">
         <div class="card-image">
-         <img src="<?php echo get_template_directory_uri(); ?>/assets/rshoome.JPG" alt="Reminiscence">
+         <img src="<?php echo get_template_directory_uri(); ?>/assets/rshoome.jpg" alt="Reminiscence">
           <div class="card-overlay">
             <span class="view-text">View Collection</span>
           </div>

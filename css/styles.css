@@ -218,3 +218,351 @@ body.fade-out {
     height: calc(var(--nav-height) + 80px);
   }
 }
+
+/* ============================================================
+   SITE FOOTER (Luxury Warm Earthy Brown)
+   ============================================================ */
+.site-footer {
+  background-color: #241e19;
+  color: #ede7dc;
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: var(--font-sans);
+  z-index: 10;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 3.5rem;
+  padding: 4.5rem 2rem 3.5rem;
+}
+
+.footer-brand h3 {
+  font-family: var(--font-serif);
+  font-size: 1.85rem;
+  font-weight: 400;
+  color: #faf6f0;
+  letter-spacing: 0.04em;
+  margin-bottom: 1rem;
+}
+
+.footer-brand p {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: #aba193;
+  max-width: 380px;
+}
+
+.footer-links h4,
+.footer-contact h4 {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #c9b9a6;
+  margin-bottom: 1.35rem;
+  font-weight: 600;
+}
+
+.footer-links a,
+.footer-contact a {
+  display: block;
+  color: #d1c8bb;
+  font-size: 0.92rem;
+  text-decoration: none;
+  margin-bottom: 0.75rem;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: #ffffff;
+  transform: translateX(3px);
+}
+
+.footer-bottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.82rem;
+  color: #8f8476;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-tagline-small {
+  font-size: 0.8rem;
+  color: #8f8476;
+  letter-spacing: 0.04em;
+}
+
+/* ============================================================
+   SHOWS & EXHIBITIONS TICKER BANNER (At very bottom)
+   ============================================================ */
+.footer-shows-banner {
+  background-color: #17130f;
+  border-top: 1px solid rgba(201, 185, 166, 0.22);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 0.85rem 0;
+  white-space: nowrap;
+}
+
+.shows-banner-heading {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #17130f;
+  padding: 0 1.75rem;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #d4a373;
+  border-right: 1px solid rgba(201, 185, 166, 0.22);
+  z-index: 2;
+  flex-shrink: 0;
+}
+
+.shows-banner-heading .shows-icon {
+  font-size: 0.85rem;
+  color: #e5b98a;
+  animation: speroPulse 2.5s infinite ease-in-out;
+}
+
+.shows-marquee {
+  display: flex;
+  overflow: hidden;
+  width: 100%;
+}
+
+.shows-marquee-track {
+  display: flex;
+  align-items: center;
+  gap: 2.75rem;
+  padding-left: 2rem;
+  animation: speroMarquee 38s linear infinite;
+  will-change: transform;
+}
+
+.shows-marquee:hover .shows-marquee-track {
+  animation-play-state: paused;
+}
+
+.show-entry {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  color: #dfd7cb;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.show-entry strong {
+  color: #faf5ed;
+  font-weight: 600;
+}
+
+.show-dot {
+  color: #c9b9a6;
+  opacity: 0.6;
+}
+
+@keyframes speroMarquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes speroPulse {
+  0%, 100% { opacity: 0.6; transform: scale(0.95); }
+  50% { opacity: 1; transform: scale(1.1); }
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+    padding: 3.5rem 1.5rem 2rem;
+  }
+  .shows-banner-heading {
+    display: none;
+  }
+  .shows-marquee-track {
+    animation-duration: 25s;
+  }
+}
+
+/* ============================================================
+   GLOBAL FALLBACK FOR SHOP US (Guarantees shop cards always render)
+   ============================================================ */
+.shop-main {
+  padding: 8rem 2rem 6rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 80vh;
+}
+
+.shop-header {
+  text-align: center;
+  margin-bottom: 4.5rem;
+}
+
+.shop-header h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  color: var(--color-text, #111);
+  margin-bottom: 1rem;
+  line-height: 1.1;
+  font-weight: 400;
+}
+
+.shop-header p {
+  font-family: var(--font-sans);
+  font-size: 1.1rem;
+  color: var(--color-text-muted, #666);
+  max-width: 480px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.shop-card {
+  position: relative;
+  display: block;
+  text-decoration: none;
+  overflow: hidden;
+  border-radius: 4px;
+  aspect-ratio: 3 / 4;
+  cursor: pointer;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              box-shadow 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.shop-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.16);
+}
+
+.shop-card-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.shop-card:hover .shop-card-img {
+  transform: scale(1.07);
+}
+
+.shop-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.88) 0%,
+    rgba(0, 0, 0, 0.18) 55%,
+    rgba(0, 0, 0, 0.05) 100%
+  );
+  transition: background 0.5s ease;
+  z-index: 1;
+}
+
+.shop-card:hover .shop-card-overlay {
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.96) 0%,
+    rgba(0, 0, 0, 0.38) 60%,
+    rgba(0, 0, 0, 0.1) 100%
+  );
+}
+
+.shop-card-body {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 2.5rem;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  color: #fff;
+}
+
+.shop-card-label {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.shop-card-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 1.15;
+}
+
+.shop-card-desc {
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.5;
+  max-width: 340px;
+}
+
+.shop-card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  padding-bottom: 2px;
+  transition: gap 0.3s ease, border-color 0.3s ease;
+}
+
+.shop-card:hover .shop-card-cta {
+  gap: 0.75rem;
+  border-color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .shop-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .shop-main {
+    padding: 6rem 1.25rem 4rem;
+  }
+  .shop-header {
+    margin-bottom: 3rem;
+  }
+}

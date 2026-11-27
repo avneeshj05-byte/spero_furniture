@@ -12,10 +12,20 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const product = productsData[productId];
 
+  function resolveAsset(url) {
+    if (!url) return '';
+    if (url.startsWith('http://') || url.startsWith('https://') || url.startsWith('//') || url.startsWith('data:')) {
+      return url;
+    }
+    const base = window.speroThemeUri || '';
+    return base ? `${base.replace(/\/$/, '')}/${url.replace(/^\//, '')}` : url;
+  }
+
   // Use dynamic images array; fallback to empty string if missing
-  const mainImage = product.images && product.images.length > 0 ? product.images[0] : '';
-  const galImage1 = product.images && product.images.length > 1 ? product.images[1] : '';
-  const galImage2 = product.images && product.images.length > 2 ? product.images[2] : '';
+  const rawImages = (product.images || []).map(resolveAsset);
+  const mainImage = rawImages.length > 0 ? rawImages[0] : '';
+  const galImage1 = rawImages.length > 1 ? rawImages[1] : '';
+  const galImage2 = rawImages.length > 2 ? rawImages[2] : '';
 
   document.getElementById('prod-img').src = mainImage;
   document.getElementById('prod-img').alt = product.name;
@@ -44,7 +54,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // ─────────────────────────────────────────────────
   //  LIGHTBOX
   // ─────────────────────────────────────────────────
-  const images = product.images || [];
+  const images = rawImages;
 
   const overlay   = document.getElementById('lightboxOverlay');
   const lbImg     = document.getElementById('lightboxImg');

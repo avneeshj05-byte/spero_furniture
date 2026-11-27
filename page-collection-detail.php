@@ -2,7 +2,7 @@
 
 <header class="hero" id="home">
     <div class="hero-media">
-      <img src="<?php echo get_template_directory_uri(); ?>/assets/collections.JPG" alt="The Obsidian Series">
+      <img src="<?php echo get_template_directory_uri(); ?>/assets/collections.jpg" alt="The Obsidian Series">
       <div class="hero-overlay"></div>
     </div>
     <div class="hero-content">

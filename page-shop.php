@@ -1,4 +1,10 @@
-<?php get_header(); ?>
+<?php
+/**
+ * Template Name: Shop Us
+ */
+
+get_header();
+?>
 
   <main class="shop-main">
 

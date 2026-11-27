@@ -46,6 +46,9 @@
     </div>
   </main>
 
+<script>
+  window.speroThemeUri = "<?php echo esc_url(get_template_directory_uri()); ?>";
+</script>
 <script src="<?php echo get_template_directory_uri(); ?>/js/chatbot.js"></script>
 <script src="<?php echo get_template_directory_uri(); ?>/js/productsData.js"></script>
 <script src="<?php echo get_template_directory_uri(); ?>/js/product.js"></script>

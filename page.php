@@ -3,6 +3,13 @@
  * Spero Furniture - Default Single Page Template
  */
 
+// If slug is shop or shop-us, load page-shop template directly
+global $post;
+if ($post && in_array($post->post_name, array('shop', 'shop-us', 'shop_us'), true)) {
+    get_template_part('page-shop');
+    return;
+}
+
 get_header();
 ?>
 
